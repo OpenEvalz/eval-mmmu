@@ -1,0 +1,51 @@
+{
+  "openevalz_version": 1,
+  "eval": {
+    "id": "mmmu",
+    "slug": "mmmu",
+    "title": "MMMU: Multimodal College-Level Understanding and Reasoning",
+    "group": "Reasoning",
+    "tags": [
+      "Multimodal"
+    ],
+    "source": "core"
+  },
+  "upstream": {
+    "repo": "https://github.com/UKGovernmentBEIS/inspect_evals",
+    "path": "src/inspect_evals/mmmu",
+    "inspect_ai": "0.3.260",
+    "eval_version": "2-A",
+    "dependency": ""
+  },
+  "execution": {
+    "class": "plain",
+    "cost_class": "low",
+    "sandbox": null,
+    "requires_internet": false,
+    "fast": false,
+    "supports_k8s": false,
+    "environment": ""
+  },
+  "tasks": [
+    {
+      "name": "mmmu_multiple_choice",
+      "samples": 847
+    },
+    {
+      "name": "mmmu_open",
+      "samples": 53
+    }
+  ],
+  "total_samples": 900,
+  "external_assets": [
+    {
+      "type": "huggingface",
+      "source": "MMMU/MMMU",
+      "state": "pinned"
+    }
+  ],
+  "scaffolds": [
+    "baseline"
+  ],
+  "generated": "2026-08-25"
+}
